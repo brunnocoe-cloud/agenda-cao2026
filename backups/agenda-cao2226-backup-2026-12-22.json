@@ -1,0 +1,2185 @@
+{
+  "trabalhos": [
+    {
+      "categoria": "extra",
+      "obs": "",
+      "concluido": true,
+      "titulo": "Seminário de apresentação do TCC - CAO I",
+      "id": "mu5r5nh7t014x0",
+      "data": "2026-09-24",
+      "disciplinaId": "",
+      "tipo": "seminario"
+    },
+    {
+      "categoria": "disciplina",
+      "concluido": true,
+      "data": "2026-09-03",
+      "obs": "",
+      "id": "mu5r74rg3pu6d3",
+      "tipo": "trabalho",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "titulo": "Debate cruzado- leitura do texto fornecido"
+    },
+    {
+      "titulo": "Resenha manuscrita",
+      "id": "mu5r7xlxmiozy0",
+      "tipo": "trabalho",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "data": "2026-09-14",
+      "categoria": "disciplina",
+      "obs": "",
+      "concluido": true
+    },
+    {
+      "titulo": "Trabalho digitalizado e apresentação",
+      "disciplinaId": "mu5mswvvfnwkft",
+      "categoria": "disciplina",
+      "data": "2026-10-13",
+      "obs": "",
+      "concluido": true,
+      "tipo": "trabalho",
+      "id": "mu5r7ypigy7oqu"
+    },
+    {
+      "categoria": "disciplina",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "concluido": true,
+      "data": "2026-09-25",
+      "titulo": "2ª Resenha manuscrita",
+      "obs": "",
+      "id": "mu5ry0og43o12s",
+      "tipo": "trabalho"
+    },
+    {
+      "id": "mu5rzl82ji7gjg",
+      "disciplinaId": "mu5mswvve2w0ss",
+      "tipo": "trabalho",
+      "data": "2026-10-02",
+      "categoria": "disciplina",
+      "titulo": "Trabalho escrito e apresentação",
+      "obs": "",
+      "concluido": true
+    },
+    {
+      "titulo": "Trabalho 02",
+      "id": "mu5s26w3x5tziv",
+      "obs": "",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "categoria": "disciplina",
+      "tipo": "trabalho",
+      "concluido": true,
+      "data": "2026-09-22"
+    },
+    {
+      "id": "mu5s9aepnbm9gn",
+      "tipo": "trabalho",
+      "data": "2026-09-17",
+      "titulo": "Apresentação do trabalho",
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "concluido": true,
+      "categoria": "disciplina",
+      "obs": ""
+    },
+    {
+      "id": "muq5mx0bkcfp99",
+      "tipo": "trabalho",
+      "obs": "",
+      "data": "2026-10-05",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "concluido": true,
+      "titulo": "3ª Resenha manuscrita",
+      "categoria": "disciplina"
+    },
+    {
+      "concluido": true,
+      "categoria": "disciplina",
+      "titulo": "4ª Resenha manuscrita",
+      "data": "2026-10-19",
+      "obs": "",
+      "tipo": "trabalho",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "id": "muq5nhqvh0zps9"
+    },
+    {
+      "obs": "",
+      "concluido": true,
+      "categoria": "disciplina",
+      "titulo": "3º Trabalho",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "id": "muq5ovdr3xe579",
+      "data": "2026-10-08",
+      "tipo": "trabalho"
+    },
+    {
+      "categoria": "disciplina",
+      "concluido": true,
+      "titulo": "Trabalho 4 e Relato de Experiência",
+      "obs": "",
+      "id": "muzv4nxzjwk88f",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "tipo": "trabalho",
+      "data": "2026-10-29"
+    },
+    {
+      "obs": "",
+      "categoria": "disciplina",
+      "disciplinaId": "mu5mswvv875cqm",
+      "concluido": true,
+      "titulo": "Apresentação e entrega do vídeo",
+      "data": "2026-10-20",
+      "id": "mvay9m1nmttppw",
+      "tipo": "trabalho"
+    },
+    {
+      "id": "mvb0cnllg4e5u8",
+      "titulo": "Apresentação do trabalho interdisciplinar",
+      "tipo": "trabalho",
+      "obs": "",
+      "data": "2026-10-23",
+      "disciplinaId": "mu5mswvvkome6m",
+      "categoria": "disciplina",
+      "concluido": true
+    },
+    {
+      "data": "2026-10-23",
+      "concluido": true,
+      "tipo": "trabalho",
+      "titulo": "Resenha Individual",
+      "disciplinaId": "mu5mswvvkome6m",
+      "categoria": "disciplina",
+      "obs": "",
+      "id": "mvb0d37teryzfw"
+    },
+    {
+      "obs": "",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "data": "2026-11-04",
+      "tipo": "trabalho",
+      "titulo": "Apresentação de trabalho",
+      "concluido": true,
+      "id": "mvtjb2lui1yhs2",
+      "categoria": "disciplina"
+    },
+    {
+      "tipo": "trabalho",
+      "titulo": "Apresentação de trabalho",
+      "id": "mvtjbos3dc171a",
+      "data": "2026-11-05",
+      "concluido": true,
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "categoria": "disciplina",
+      "obs": ""
+    },
+    {
+      "disciplinaId": "mu5mswvvcks7le",
+      "obs": "",
+      "titulo": "Apresentação de trabalho",
+      "concluido": true,
+      "id": "mw50svhxvz0w7f",
+      "categoria": "disciplina",
+      "data": "2026-11-12",
+      "tipo": "trabalho"
+    },
+    {
+      "concluido": false,
+      "disciplinaId": "mu5mswvvtxldg8",
+      "id": "mw9olfex0qljp3",
+      "categoria": "disciplina",
+      "tipo": "trabalho",
+      "obs": "Envio até o último dia de novembro.",
+      "data": "2026-11-30",
+      "titulo": "Trabalho interdisciplinar — Estatística, TI e Sociologia do Crime e da Violência"
+    },
+    {
+      "data": "2026-11-18",
+      "tipo": "trabalho",
+      "disciplinaId": "mu5mswvvbkg8px",
+      "id": "mwkxd8su3z2hj4",
+      "concluido": true,
+      "obs": "",
+      "titulo": "Apresentação e envio dos artefatos",
+      "categoria": "disciplina"
+    },
+    {
+      "categoria": "disciplina",
+      "id": "mwkxeiia8xz20s",
+      "concluido": true,
+      "titulo": "Entrega da Resenha via PA",
+      "tipo": "trabalho",
+      "data": "2026-11-22",
+      "disciplinaId": "mu5mswvvbkg8px",
+      "obs": ""
+    },
+    {
+      "id": "mwkxfwyl9lzo9b",
+      "tipo": "trabalho",
+      "titulo": "Envio do trabalho via PA",
+      "data": "2026-11-18",
+      "disciplinaId": "mu5mswvvvrirs4",
+      "categoria": "disciplina",
+      "obs": "",
+      "concluido": true
+    },
+    {
+      "data": "2026-11-18",
+      "tipo": "trabalho",
+      "titulo": "Trabalho Interdisciplinar - Gestão Logística e GOF",
+      "disciplinaId": "mu5mswvvcks7le",
+      "id": "mwkxh9jb64q7hf",
+      "obs": "",
+      "concluido": false,
+      "categoria": "disciplina"
+    }
+  ],
+  "horarios": [
+    {
+      "disciplinaId": "mu5mswvvip7j82",
+      "slot": "1",
+      "local": "",
+      "semana": "2026-09-21",
+      "id": "mu5rwrrlotev2o",
+      "tipo": "disciplina",
+      "dia": "1"
+    },
+    {
+      "id": "mu5rwsouy2gqqm",
+      "slot": "2",
+      "dia": "1",
+      "semana": "2026-09-21",
+      "local": "",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvip7j82"
+    },
+    {
+      "disciplinaId": "mu5mswvvqdrn98",
+      "dia": "1",
+      "slot": "3",
+      "id": "mu5rwtndiweh69",
+      "local": "",
+      "semana": "2026-09-21",
+      "tipo": "disciplina"
+    },
+    {
+      "disciplinaId": "mu5mswvvqdrn98",
+      "semana": "2026-09-21",
+      "slot": "4",
+      "local": "",
+      "id": "mu5rwul7fcfnl8",
+      "tipo": "disciplina",
+      "dia": "1"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "2",
+      "id": "mu5rwvivi6u4no",
+      "semana": "2026-09-21",
+      "disciplinaId": "mu5mswvvbkg8px",
+      "slot": "1",
+      "local": ""
+    },
+    {
+      "disciplinaId": "mu5mswvvbkg8px",
+      "id": "mu5rwwgh5v2pca",
+      "tipo": "disciplina",
+      "semana": "2026-09-21",
+      "local": "",
+      "dia": "2",
+      "slot": "2"
+    },
+    {
+      "local": "",
+      "semana": "2026-09-21",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "id": "mu5rwxehiatkke",
+      "slot": "3",
+      "dia": "2"
+    },
+    {
+      "id": "mu5rwycg36vpr3",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "slot": "4",
+      "dia": "2",
+      "local": "",
+      "tipo": "disciplina",
+      "semana": "2026-09-21"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "3",
+      "semana": "2026-09-21",
+      "id": "mu5rxczs2l4j6v",
+      "slot": "1",
+      "disciplinaId": "mu5mswvvvrirs4",
+      "local": "09h30–11h10 (horário alterado por causa da visita ao Sicoob às 8h)"
+    },
+    {
+      "slot": "2",
+      "disciplinaId": "mu5mswvvvrirs4",
+      "dia": "3",
+      "local": "11h20–13h00 (horário alterado)",
+      "semana": "2026-09-21",
+      "tipo": "disciplina",
+      "id": "mu5rxehbs1zyob"
+    },
+    {
+      "slot": "1",
+      "titulo": "Seminário de apresentação dos projetos de intervenção - CAO I 2026",
+      "semana": "2026-09-21",
+      "dia": "4",
+      "tipo": "extra",
+      "id": "mu5rxfbl4gomlf",
+      "local": ""
+    },
+    {
+      "slot": "2",
+      "id": "mu5rxg595j6fb1",
+      "dia": "4",
+      "local": "",
+      "semana": "2026-09-21",
+      "titulo": "Seminário de apresentação dos projetos de intervenção - CAO I 2026",
+      "tipo": "extra"
+    },
+    {
+      "slot": "3",
+      "semana": "2026-09-21",
+      "titulo": "Seminário de apresentação dos projetos de intervenção - CAO I 2026",
+      "dia": "4",
+      "local": "",
+      "tipo": "extra",
+      "id": "mu5rxgz98d2b9m"
+    },
+    {
+      "dia": "4",
+      "slot": "4",
+      "id": "mu5rxhtx6tnwyt",
+      "tipo": "extra",
+      "semana": "2026-09-21",
+      "titulo": "Seminário de apresentação dos projetos de intervenção - CAO I 2026",
+      "local": ""
+    },
+    {
+      "local": "",
+      "semana": "2026-09-21",
+      "tipo": "disciplina",
+      "dia": "5",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "slot": "1",
+      "id": "mu5rxirmmdqr8d"
+    },
+    {
+      "disciplinaId": "mu5mswvvfrzi34",
+      "slot": "2",
+      "local": "",
+      "id": "mu5rxkbj6gmp7d",
+      "semana": "2026-09-21",
+      "dia": "5",
+      "tipo": "disciplina"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "1",
+      "local": "",
+      "id": "mu5s6m9w43k9b2",
+      "semana": "2026-09-14",
+      "slot": "3",
+      "disciplinaId": "mu5mswvvfrzi34"
+    },
+    {
+      "local": "",
+      "id": "mu5s6of590tal6",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "semana": "2026-09-14",
+      "tipo": "disciplina",
+      "dia": "1",
+      "slot": "4"
+    },
+    {
+      "disciplinaId": "mu5mswvvcks7le",
+      "id": "mu5s6px0dor771",
+      "semana": "2026-09-14",
+      "slot": "1",
+      "dia": "2",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "id": "mu5s6quzn7ocla",
+      "semana": "2026-09-14",
+      "local": "",
+      "dia": "2",
+      "disciplinaId": "mu5mswvvcks7le",
+      "slot": "2"
+    },
+    {
+      "slot": "1",
+      "local": "",
+      "dia": "3",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "semana": "2026-09-14",
+      "tipo": "disciplina",
+      "id": "mu5s6rt0yhr1st"
+    },
+    {
+      "dia": "3",
+      "tipo": "disciplina",
+      "id": "mu5s6sqqloe23x",
+      "semana": "2026-09-14",
+      "local": "",
+      "slot": "2",
+      "disciplinaId": "mu5mswvvtxldg8"
+    },
+    {
+      "semana": "2026-09-14",
+      "disciplinaId": "mu5mswvve2w0ss",
+      "local": "",
+      "slot": "3",
+      "id": "mu5s6tovvcf242",
+      "dia": "3",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-09-14",
+      "disciplinaId": "mu5mswvve2w0ss",
+      "tipo": "disciplina",
+      "id": "mu5s6umpg1kt9s",
+      "local": "",
+      "slot": "4",
+      "dia": "3"
+    },
+    {
+      "semana": "2026-09-14",
+      "slot": "1",
+      "dia": "4",
+      "id": "mu5s6vkxol1oqh",
+      "local": "",
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "tipo": "disciplina"
+    },
+    {
+      "slot": "2",
+      "local": "",
+      "id": "mu5s6x42wl1pwi",
+      "semana": "2026-09-14",
+      "dia": "4",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvv9a1y6z"
+    },
+    {
+      "disciplinaId": "mu5mswvv875cqm",
+      "local": "",
+      "slot": "3",
+      "id": "mu5s6y1ue7xfr0",
+      "semana": "2026-09-14",
+      "dia": "4",
+      "tipo": "disciplina"
+    },
+    {
+      "id": "mu5s6yzo6ddgds",
+      "local": "",
+      "disciplinaId": "mu5mswvv875cqm",
+      "slot": "4",
+      "semana": "2026-09-14",
+      "dia": "4",
+      "tipo": "disciplina"
+    },
+    {
+      "slot": "1",
+      "id": "mu5s7buyqvzw9u",
+      "semana": "2026-09-14",
+      "titulo": "VAGO",
+      "local": "",
+      "dia": "1",
+      "tipo": "extra"
+    },
+    {
+      "tipo": "extra",
+      "id": "mu5s7gvvft8vf4",
+      "local": "",
+      "dia": "1",
+      "slot": "2",
+      "semana": "2026-09-14",
+      "titulo": "VAGO"
+    },
+    {
+      "tipo": "extra",
+      "dia": "2",
+      "slot": "3",
+      "local": "",
+      "id": "mu5s7r4kllkwme",
+      "titulo": "VAGO",
+      "semana": "2026-09-14"
+    },
+    {
+      "local": "",
+      "titulo": "VAGO",
+      "semana": "2026-09-14",
+      "tipo": "extra",
+      "id": "mu5s7uyofzw13h",
+      "dia": "2",
+      "slot": "4"
+    },
+    {
+      "dia": "5",
+      "slot": "1",
+      "id": "mu5s80d0o9z9hs",
+      "semana": "2026-09-14",
+      "titulo": "VAGO",
+      "tipo": "extra",
+      "local": ""
+    },
+    {
+      "slot": "2",
+      "titulo": "VAGO",
+      "semana": "2026-09-14",
+      "dia": "5",
+      "local": "",
+      "tipo": "extra",
+      "id": "mu5s84d7czaka7"
+    },
+    {
+      "tipo": "extra",
+      "local": "",
+      "dia": "5",
+      "id": "mu5s87pd83izgi",
+      "semana": "2026-09-14",
+      "titulo": "VAGO",
+      "slot": "3"
+    },
+    {
+      "titulo": "VAGO",
+      "semana": "2026-09-14",
+      "id": "mu5s8bj9sxct24",
+      "local": "",
+      "slot": "4",
+      "dia": "5",
+      "tipo": "extra"
+    },
+    {
+      "local": "",
+      "tipo": "extra",
+      "semana": "2026-09-28",
+      "titulo": "REUNIÃO GDO",
+      "slot": "1",
+      "id": "mugxxiq68n6wwm",
+      "dia": "1"
+    },
+    {
+      "dia": "1",
+      "slot": "2",
+      "id": "mugxxnuvhgz37w",
+      "local": "",
+      "tipo": "extra",
+      "semana": "2026-09-28",
+      "titulo": "REUNIÃO GDO"
+    },
+    {
+      "tipo": "disciplina",
+      "semana": "2026-09-28",
+      "local": "",
+      "id": "mugxxwtsuaetuh",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "dia": "1",
+      "slot": "3"
+    },
+    {
+      "tipo": "disciplina",
+      "semana": "2026-09-28",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "id": "mugxy3jsd0s7dt",
+      "local": "",
+      "dia": "1",
+      "slot": "4"
+    },
+    {
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvcks7le",
+      "id": "mugxyjquf61ap9",
+      "local": "",
+      "dia": "2",
+      "semana": "2026-09-28",
+      "slot": "1"
+    },
+    {
+      "slot": "2",
+      "dia": "2",
+      "disciplinaId": "mu5mswvvcks7le",
+      "id": "mugxymehrpbrxt",
+      "tipo": "disciplina",
+      "semana": "2026-09-28",
+      "local": ""
+    },
+    {
+      "disciplinaId": "mu5mswvv875cqm",
+      "tipo": "disciplina",
+      "local": "",
+      "semana": "2026-09-28",
+      "dia": "2",
+      "slot": "3",
+      "id": "mugxywjlg6k5qu"
+    },
+    {
+      "tipo": "disciplina",
+      "local": "",
+      "slot": "4",
+      "id": "mugxyyqfboq6kf",
+      "dia": "2",
+      "semana": "2026-09-28",
+      "disciplinaId": "mu5mswvv875cqm"
+    },
+    {
+      "local": "",
+      "semana": "2026-09-28",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "id": "mugxz8kwuzhjm2",
+      "tipo": "disciplina",
+      "dia": "3",
+      "slot": "1"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "3",
+      "slot": "2",
+      "local": "",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "semana": "2026-09-28",
+      "id": "mugxzaj06y7j9w"
+    },
+    {
+      "slot": "1",
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "dia": "4",
+      "local": "",
+      "semana": "2026-09-28",
+      "id": "mugxzisq168o6t",
+      "tipo": "disciplina"
+    },
+    {
+      "dia": "4",
+      "tipo": "disciplina",
+      "id": "mugxzlsiax5vwi",
+      "semana": "2026-09-28",
+      "slot": "2",
+      "local": "",
+      "disciplinaId": "mu5mswvv9a1y6z"
+    },
+    {
+      "slot": "1",
+      "disciplinaId": "mu5mswvve2w0ss",
+      "local": "",
+      "semana": "2026-09-28",
+      "dia": "5",
+      "id": "mugy0a78nf7qme",
+      "tipo": "disciplina"
+    },
+    {
+      "tipo": "disciplina",
+      "local": "",
+      "disciplinaId": "mu5mswvve2w0ss",
+      "id": "mugy0d9cxkfkxj",
+      "slot": "2",
+      "dia": "5",
+      "semana": "2026-09-28"
+    },
+    {
+      "id": "muv6gonkcpo03c",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvodd5me",
+      "semana": "2026-10-05",
+      "local": "",
+      "dia": "1",
+      "slot": "1"
+    },
+    {
+      "semana": "2026-10-05",
+      "tipo": "disciplina",
+      "local": "",
+      "disciplinaId": "mu5mswvvodd5me",
+      "id": "muv6greu3a2r2n",
+      "dia": "1",
+      "slot": "2"
+    },
+    {
+      "disciplinaId": "mu5mswvvfrzi34",
+      "tipo": "disciplina",
+      "id": "muv6gt2wvc4eot",
+      "local": "",
+      "dia": "1",
+      "slot": "3",
+      "semana": "2026-10-05"
+    },
+    {
+      "tipo": "disciplina",
+      "local": "",
+      "id": "muv6gvtwaiurjr",
+      "disciplinaId": "mu5mswvvfrzi34",
+      "slot": "4",
+      "dia": "1",
+      "semana": "2026-10-05"
+    },
+    {
+      "local": "",
+      "disciplinaId": "mu5mswvvbkg8px",
+      "slot": "1",
+      "semana": "2026-10-05",
+      "id": "muv6gysd44fubk",
+      "dia": "2",
+      "tipo": "disciplina"
+    },
+    {
+      "local": "",
+      "semana": "2026-10-05",
+      "disciplinaId": "mu5mswvvbkg8px",
+      "tipo": "disciplina",
+      "id": "muv6h0ovhfsj3j",
+      "dia": "2",
+      "slot": "2"
+    },
+    {
+      "tipo": "disciplina",
+      "id": "muv6h3exgqzyk9",
+      "dia": "2",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "local": "",
+      "slot": "3",
+      "semana": "2026-10-05"
+    },
+    {
+      "local": "",
+      "tipo": "disciplina",
+      "dia": "2",
+      "slot": "4",
+      "semana": "2026-10-05",
+      "id": "muv6h4wl4fyevo",
+      "disciplinaId": "mu5mswvv3cr0ce"
+    },
+    {
+      "slot": "4",
+      "dia": "3",
+      "titulo": "Visita ao Mineirão",
+      "semana": "2026-10-05",
+      "id": "muv6h77v8y2qt1",
+      "tipo": "extra",
+      "local": "A partir das 18h30"
+    },
+    {
+      "slot": "3",
+      "dia": "4",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "id": "muv6h860ygbvh9",
+      "tipo": "disciplina",
+      "semana": "2026-10-05",
+      "local": ""
+    },
+    {
+      "slot": "4",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "semana": "2026-10-05",
+      "local": "",
+      "dia": "4",
+      "tipo": "disciplina",
+      "id": "muv6h9o5ejmqbu"
+    },
+    {
+      "slot": "1",
+      "semana": "2026-10-05",
+      "dia": "5",
+      "local": "",
+      "id": "muv6hbexbcy4g7",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvkome6m"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "5",
+      "local": "",
+      "id": "muv6hcwenqn2ot",
+      "slot": "2",
+      "disciplinaId": "mu5mswvvkome6m",
+      "semana": "2026-10-05"
+    },
+    {
+      "local": "",
+      "tipo": "extra",
+      "id": "muzr8j1tpfuy8z",
+      "semana": "2026-10-12",
+      "titulo": "FERIADO",
+      "slot": "1",
+      "dia": "1"
+    },
+    {
+      "tipo": "extra",
+      "local": "",
+      "dia": "1",
+      "titulo": "FERIADO",
+      "semana": "2026-10-12",
+      "id": "muzr8o6g1u3soi",
+      "slot": "2"
+    },
+    {
+      "tipo": "extra",
+      "local": "",
+      "dia": "1",
+      "id": "muzr8t4f1rgeok",
+      "slot": "3",
+      "semana": "2026-10-12",
+      "titulo": "FERIADO"
+    },
+    {
+      "dia": "1",
+      "tipo": "extra",
+      "id": "muzr8xyq98luav",
+      "slot": "4",
+      "local": "",
+      "semana": "2026-10-12",
+      "titulo": "FERIADO"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "2",
+      "id": "muzr9f18nioxrx",
+      "disciplinaId": "mu5mswvvfnwkft",
+      "local": "",
+      "slot": "1",
+      "semana": "2026-10-12"
+    },
+    {
+      "slot": "2",
+      "disciplinaId": "mu5mswvvfnwkft",
+      "semana": "2026-10-12",
+      "dia": "2",
+      "tipo": "disciplina",
+      "local": "",
+      "id": "muzr9ifsf0i1z8"
+    },
+    {
+      "tipo": "disciplina",
+      "id": "muzra8ur06rn7z",
+      "local": "",
+      "dia": "2",
+      "slot": "3",
+      "semana": "2026-10-12",
+      "disciplinaId": "mu5mswvvip7j82"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "2",
+      "semana": "2026-10-12",
+      "disciplinaId": "mu5mswvvip7j82",
+      "slot": "4",
+      "id": "muzrad1nj5u1t4",
+      "local": ""
+    },
+    {
+      "local": "",
+      "slot": "1",
+      "semana": "2026-10-12",
+      "disciplinaId": "mu5mswvvip7j82",
+      "dia": "3",
+      "id": "muzral6idvkxtx",
+      "tipo": "disciplina"
+    },
+    {
+      "slot": "2",
+      "disciplinaId": "mu5mswvvip7j82",
+      "semana": "2026-10-12",
+      "id": "muzrao694spe7a",
+      "local": "",
+      "tipo": "disciplina",
+      "dia": "3"
+    },
+    {
+      "local": "",
+      "semana": "2026-10-12",
+      "tipo": "disciplina",
+      "id": "muzraxh8ulsth5",
+      "slot": "1",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "dia": "4"
+    },
+    {
+      "dia": "4",
+      "semana": "2026-10-12",
+      "id": "muzrb08i71t1ba",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "slot": "2",
+      "local": "",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-10-12",
+      "local": "",
+      "id": "muzrbegt1ihb22",
+      "slot": "3",
+      "dia": "4",
+      "disciplinaId": "mu5mswvvvrirs4",
+      "tipo": "disciplina"
+    },
+    {
+      "local": "",
+      "slot": "4",
+      "semana": "2026-10-12",
+      "id": "muzrbhdpm71p58",
+      "tipo": "disciplina",
+      "dia": "4",
+      "disciplinaId": "mu5mswvvvrirs4"
+    },
+    {
+      "disciplinaId": "mu5mswvvkome6m",
+      "tipo": "disciplina",
+      "local": "",
+      "id": "muzrca0vkrwpn9",
+      "dia": "5",
+      "slot": "1",
+      "semana": "2026-10-12"
+    },
+    {
+      "semana": "2026-10-12",
+      "local": "",
+      "slot": "2",
+      "disciplinaId": "mu5mswvvkome6m",
+      "id": "muzrcchybm8yq7",
+      "dia": "5",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-10-19",
+      "dia": "1",
+      "id": "mvay4yw8la7z7w",
+      "slot": "1",
+      "local": "",
+      "disciplinaId": "mu5mswvvodd5me",
+      "tipo": "disciplina"
+    },
+    {
+      "dia": "1",
+      "id": "mvay4yw8d8fogz",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvodd5me",
+      "local": "",
+      "slot": "2",
+      "semana": "2026-10-19"
+    },
+    {
+      "semana": "2026-10-19",
+      "disciplinaId": "mu5mswvvqdrn98",
+      "id": "mvay4yw8pdld75",
+      "slot": "3",
+      "dia": "1",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "semana": "2026-10-19",
+      "dia": "1",
+      "disciplinaId": "mu5mswvvqdrn98",
+      "slot": "4",
+      "local": "",
+      "id": "mvay4yw8lrb5g9"
+    },
+    {
+      "dia": "2",
+      "tipo": "disciplina",
+      "local": "",
+      "id": "mvay4yw8rl7h5n",
+      "semana": "2026-10-19",
+      "slot": "1",
+      "disciplinaId": "mu5mswvvbkg8px"
+    },
+    {
+      "semana": "2026-10-19",
+      "slot": "2",
+      "id": "mvay4yw8d4rlrq",
+      "disciplinaId": "mu5mswvvip7j82",
+      "dia": "2",
+      "local": "",
+      "tipo": "disciplina"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "2",
+      "id": "mvay4yw8vrwdpf",
+      "disciplinaId": "mu5mswvv875cqm",
+      "semana": "2026-10-19",
+      "local": "",
+      "slot": "3"
+    },
+    {
+      "id": "mvay4yw8prcw90",
+      "dia": "2",
+      "disciplinaId": "mu5mswvv875cqm",
+      "slot": "4",
+      "semana": "2026-10-19",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "local": "",
+      "slot": "1",
+      "semana": "2026-10-19",
+      "disciplinaId": "mu5mswvvb6psya",
+      "id": "mvay4yw80g5202",
+      "tipo": "disciplina",
+      "dia": "3"
+    },
+    {
+      "tipo": "disciplina",
+      "local": "",
+      "disciplinaId": "mu5mswvvb6psya",
+      "slot": "2",
+      "semana": "2026-10-19",
+      "dia": "3",
+      "id": "mvay4yw8sdwy8m"
+    },
+    {
+      "semana": "2026-10-19",
+      "id": "mvay4yw8sjh7ro",
+      "slot": "1",
+      "disciplinaId": "mu5mswvvip7j82",
+      "dia": "4",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "id": "mvay4yw8egeamh",
+      "tipo": "disciplina",
+      "local": "",
+      "dia": "4",
+      "slot": "2",
+      "disciplinaId": "mu5mswvvip7j82",
+      "semana": "2026-10-19"
+    },
+    {
+      "id": "mvay4yw8z72bek",
+      "slot": "3",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "dia": "4",
+      "tipo": "disciplina",
+      "semana": "2026-10-19",
+      "local": ""
+    },
+    {
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "id": "mvay4yw8aa518c",
+      "semana": "2026-10-19",
+      "slot": "4",
+      "dia": "4",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "id": "mvay4yw8swp8jg",
+      "tipo": "disciplina",
+      "dia": "5",
+      "local": "",
+      "disciplinaId": "mu5mswvvkome6m",
+      "slot": "1",
+      "semana": "2026-10-19"
+    },
+    {
+      "semana": "2026-10-19",
+      "slot": "2",
+      "local": "",
+      "disciplinaId": "mu5mswvvkome6m",
+      "id": "mvay4yw8y9m6bp",
+      "tipo": "disciplina",
+      "dia": "5"
+    },
+    {
+      "tipo": "disciplina",
+      "id": "mvl2yufkwx5fsa",
+      "dia": "1",
+      "local": "",
+      "disciplinaId": "mu5mswvvrnamhx",
+      "slot": "1",
+      "semana": "2026-10-26"
+    },
+    {
+      "slot": "2",
+      "disciplinaId": "mu5mswvvrnamhx",
+      "local": "",
+      "dia": "1",
+      "semana": "2026-10-26",
+      "tipo": "disciplina",
+      "id": "mvl2yufkwcrmjr"
+    },
+    {
+      "local": "",
+      "tipo": "disciplina",
+      "id": "mvl2yufkvrscr0",
+      "disciplinaId": "mu5mswvvb6psya",
+      "semana": "2026-10-26",
+      "dia": "1",
+      "slot": "3"
+    },
+    {
+      "slot": "4",
+      "dia": "1",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvb6psya",
+      "id": "mvl2yufkuur4am",
+      "semana": "2026-10-26",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "semana": "2026-10-26",
+      "dia": "2",
+      "slot": "1",
+      "local": "",
+      "disciplinaId": "mu5mswvvcks7le",
+      "id": "mvl2yufkr7hrhr"
+    },
+    {
+      "dia": "2",
+      "tipo": "disciplina",
+      "id": "mvl2yufk0szcgb",
+      "disciplinaId": "mu5mswvvcks7le",
+      "semana": "2026-10-26",
+      "slot": "2",
+      "local": ""
+    },
+    {
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "local": "",
+      "tipo": "disciplina",
+      "semana": "2026-10-26",
+      "dia": "2",
+      "slot": "3",
+      "id": "mvl2yufkjy1ypk"
+    },
+    {
+      "dia": "2",
+      "slot": "4",
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "id": "mvl2yufkxxm1ky",
+      "tipo": "disciplina",
+      "semana": "2026-10-26",
+      "local": ""
+    },
+    {
+      "slot": "1",
+      "local": "",
+      "semana": "2026-10-26",
+      "id": "mvl2yufkxmbt05",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "dia": "3",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-10-26",
+      "local": "",
+      "slot": "2",
+      "id": "mvl2yufkizqhmo",
+      "dia": "3",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvhmosp8"
+    },
+    {
+      "semana": "2026-10-26",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "id": "mvl2yufkcride4",
+      "local": "",
+      "slot": "1",
+      "dia": "4",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-10-26",
+      "local": "",
+      "slot": "2",
+      "disciplinaId": "mu5mswvvzwpejc",
+      "tipo": "disciplina",
+      "dia": "4",
+      "id": "mvl2yufkuu4bft"
+    },
+    {
+      "slot": "1",
+      "semana": "2026-10-26",
+      "titulo": "FERIADO - DIA DO SERVIDOR PÚBLICO",
+      "dia": "5",
+      "local": "",
+      "id": "mvl2yufkongepc",
+      "tipo": "extra"
+    },
+    {
+      "dia": "5",
+      "slot": "2",
+      "local": "",
+      "id": "mvl2yufkh5n3bl",
+      "tipo": "extra",
+      "semana": "2026-10-26",
+      "titulo": "FERIADO - DIA DO SERVIDOR PÚBLICO"
+    },
+    {
+      "semana": "2026-10-26",
+      "titulo": "FERIADO - DIA DO SERVIDOR PÚBLICO",
+      "tipo": "extra",
+      "local": "",
+      "id": "mvl2yufkfg91ly",
+      "dia": "5",
+      "slot": "3"
+    },
+    {
+      "semana": "2026-10-26",
+      "titulo": "FERIADO - DIA DO SERVIDOR PÚBLICO",
+      "id": "mvl2yufkma3j0w",
+      "local": "",
+      "slot": "4",
+      "dia": "5",
+      "tipo": "extra"
+    },
+    {
+      "slot": "1",
+      "semana": "2026-11-02",
+      "titulo": "FERIADO",
+      "dia": "1",
+      "local": "",
+      "id": "mvtj7193q6rcqv",
+      "tipo": "extra"
+    },
+    {
+      "titulo": "FERIADO",
+      "semana": "2026-11-02",
+      "id": "mvtj7193akz058",
+      "slot": "2",
+      "dia": "1",
+      "local": "",
+      "tipo": "extra"
+    },
+    {
+      "slot": "3",
+      "local": "",
+      "semana": "2026-11-02",
+      "titulo": "FERIADO",
+      "id": "mvtj7193mv7xwl",
+      "dia": "1",
+      "tipo": "extra"
+    },
+    {
+      "slot": "4",
+      "dia": "1",
+      "id": "mvtj7193rry1qm",
+      "tipo": "extra",
+      "titulo": "FERIADO",
+      "semana": "2026-11-02",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvqdrn98",
+      "dia": "2",
+      "slot": "1",
+      "local": "",
+      "id": "mvvg6v0o7piya2",
+      "semana": "2026-11-02"
+    },
+    {
+      "disciplinaId": "mu5mswvvqdrn98",
+      "tipo": "disciplina",
+      "dia": "2",
+      "id": "mvvg6v0okn9fnl",
+      "slot": "2",
+      "local": "",
+      "semana": "2026-11-02"
+    },
+    {
+      "disciplinaId": "mu5mswvvvrirs4",
+      "tipo": "disciplina",
+      "semana": "2026-11-02",
+      "local": "",
+      "id": "mvvg6v0oxxdtdc",
+      "slot": "3",
+      "dia": "2"
+    },
+    {
+      "tipo": "disciplina",
+      "semana": "2026-11-02",
+      "dia": "2",
+      "local": "",
+      "id": "mvvg6v0o80i4sf",
+      "slot": "4",
+      "disciplinaId": "mu5mswvvvrirs4"
+    },
+    {
+      "slot": "1",
+      "dia": "3",
+      "local": "",
+      "semana": "2026-11-02",
+      "id": "mvvg6v0oh9p018",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvtxldg8"
+    },
+    {
+      "semana": "2026-11-02",
+      "id": "mvvg6v0ovkh07u",
+      "slot": "2",
+      "dia": "3",
+      "tipo": "disciplina",
+      "local": "",
+      "disciplinaId": "mu5mswvvtxldg8"
+    },
+    {
+      "dia": "3",
+      "slot": "3",
+      "id": "mvvg6v0o81o1u5",
+      "disciplinaId": "mu5mswvvtxldg8",
+      "tipo": "disciplina",
+      "semana": "2026-11-02",
+      "local": ""
+    },
+    {
+      "semana": "2026-11-02",
+      "id": "mvvg6v0od56ucn",
+      "slot": "1",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "dia": "4",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "4",
+      "id": "mvvg6v0oa011d4",
+      "semana": "2026-11-02",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "local": "",
+      "slot": "2"
+    },
+    {
+      "slot": "1",
+      "semana": "2026-11-02",
+      "local": "",
+      "id": "mvvg6v0oidyq8k",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "dia": "5",
+      "tipo": "disciplina"
+    },
+    {
+      "dia": "5",
+      "id": "mvvg6v0o44frv3",
+      "slot": "2",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "tipo": "disciplina",
+      "semana": "2026-11-02",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "dia": "4",
+      "slot": "3",
+      "local": "",
+      "id": "mw0re1x1esjk0u",
+      "semana": "2026-11-02"
+    },
+    {
+      "semana": "2026-11-02",
+      "slot": "4",
+      "disciplinaId": "mu5mswvv9a1y6z",
+      "local": "",
+      "dia": "4",
+      "tipo": "disciplina",
+      "id": "mw0re433gcoykq"
+    },
+    {
+      "disciplinaId": "mu5mswvvodd5me",
+      "slot": "1",
+      "local": "",
+      "semana": "2026-11-09",
+      "id": "mw9bsmc30mvjsi",
+      "dia": "1",
+      "tipo": "disciplina"
+    },
+    {
+      "local": "",
+      "id": "mw9bsmc33s7bl0",
+      "semana": "2026-11-09",
+      "tipo": "disciplina",
+      "dia": "1",
+      "disciplinaId": "mu5mswvvodd5me",
+      "slot": "2"
+    },
+    {
+      "local": "",
+      "semana": "2026-11-09",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvb6psya",
+      "id": "mw9bsmc3uqvzve",
+      "slot": "3",
+      "dia": "1"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "1",
+      "id": "mw9bsmc37mwvgm",
+      "disciplinaId": "mu5mswvvb6psya",
+      "local": "",
+      "slot": "4",
+      "semana": "2026-11-09"
+    },
+    {
+      "id": "mw9bsmc3w8jqqp",
+      "slot": "1",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "dia": "2",
+      "tipo": "disciplina",
+      "local": "",
+      "semana": "2026-11-09"
+    },
+    {
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "tipo": "disciplina",
+      "dia": "2",
+      "semana": "2026-11-09",
+      "slot": "2",
+      "id": "mw9bsmc3mkle1d",
+      "local": ""
+    },
+    {
+      "id": "mw9bsmc3b2d05t",
+      "slot": "1",
+      "dia": "3",
+      "disciplinaId": "mu5mswvvqdrn98",
+      "local": "",
+      "tipo": "disciplina",
+      "semana": "2026-11-09"
+    },
+    {
+      "slot": "2",
+      "dia": "3",
+      "id": "mw9bsmc3yqccbt",
+      "disciplinaId": "mu5mswvvqdrn98",
+      "tipo": "disciplina",
+      "semana": "2026-11-09",
+      "local": ""
+    },
+    {
+      "disciplinaId": "mu5mswvvhmosp8",
+      "tipo": "disciplina",
+      "id": "mw9bsmc37dayfl",
+      "semana": "2026-11-09",
+      "local": "",
+      "dia": "3",
+      "slot": "3"
+    },
+    {
+      "local": "",
+      "semana": "2026-11-09",
+      "tipo": "disciplina",
+      "id": "mw9bsmc3sgltm8",
+      "dia": "3",
+      "slot": "4",
+      "disciplinaId": "mu5mswvvhmosp8"
+    },
+    {
+      "tipo": "disciplina",
+      "local": "",
+      "dia": "4",
+      "slot": "1",
+      "semana": "2026-11-09",
+      "id": "mw9bsmc3sszrha",
+      "disciplinaId": "mu5mswvv3cr0ce"
+    },
+    {
+      "id": "mw9bsmc3m32xel",
+      "slot": "2",
+      "dia": "4",
+      "local": "",
+      "semana": "2026-11-09",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "tipo": "disciplina"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "4",
+      "id": "mw9bsmc3muzv81",
+      "slot": "3",
+      "disciplinaId": "mu5mswvvcks7le",
+      "local": "",
+      "semana": "2026-11-09"
+    },
+    {
+      "local": "",
+      "slot": "4",
+      "semana": "2026-11-09",
+      "id": "mw9bsmc32wq4eb",
+      "disciplinaId": "mu5mswvvcks7le",
+      "dia": "4",
+      "tipo": "disciplina"
+    },
+    {
+      "id": "mw9bsmc3kudpkx",
+      "local": "",
+      "slot": "1",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "dia": "5",
+      "semana": "2026-11-09",
+      "tipo": "disciplina"
+    },
+    {
+      "dia": "5",
+      "id": "mw9bsmc300i7td",
+      "slot": "2",
+      "local": "",
+      "semana": "2026-11-09",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvd2pznb"
+    },
+    {
+      "semana": "2026-11-16",
+      "slot": "1",
+      "dia": "1",
+      "local": "",
+      "disciplinaId": "mu5mswvvb6psya",
+      "tipo": "disciplina",
+      "id": "mwjnw3yxmnxws9"
+    },
+    {
+      "id": "mwjnw3yxe4gh5s",
+      "tipo": "disciplina",
+      "semana": "2026-11-16",
+      "disciplinaId": "mu5mswvvb6psya",
+      "local": "",
+      "dia": "1",
+      "slot": "2"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "2",
+      "id": "mwjnw3yx9dqkdt",
+      "disciplinaId": "mu5mswvvrnamhx",
+      "slot": "1",
+      "local": "",
+      "semana": "2026-11-16"
+    },
+    {
+      "dia": "2",
+      "slot": "2",
+      "id": "mwjnw3yxpysu1e",
+      "semana": "2026-11-16",
+      "disciplinaId": "mu5mswvvrnamhx",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "2",
+      "disciplinaId": "mu5mswvvvrirs4",
+      "id": "mwjnw3yxz0mg17",
+      "semana": "2026-11-16",
+      "local": "",
+      "slot": "3"
+    },
+    {
+      "slot": "4",
+      "disciplinaId": "mu5mswvvvrirs4",
+      "id": "mwjnw3yxbm77gu",
+      "local": "",
+      "semana": "2026-11-16",
+      "dia": "2",
+      "tipo": "disciplina"
+    },
+    {
+      "tipo": "disciplina",
+      "dia": "3",
+      "id": "mwjnw3yx4kttox",
+      "local": "",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "slot": "1",
+      "semana": "2026-11-16"
+    },
+    {
+      "id": "mwjnw3yxovmnp6",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "semana": "2026-11-16",
+      "slot": "2",
+      "dia": "3",
+      "local": "",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-11-16",
+      "disciplinaId": "mu5mswvvvrirs4",
+      "slot": "3",
+      "local": "",
+      "id": "mwjnw3yxdt23nb",
+      "dia": "3",
+      "tipo": "disciplina"
+    },
+    {
+      "disciplinaId": "mu5mswvvbkg8px",
+      "tipo": "disciplina",
+      "id": "mwjnw3yx8s7t2o",
+      "local": "",
+      "dia": "3",
+      "slot": "4",
+      "semana": "2026-11-16"
+    },
+    {
+      "slot": "1",
+      "local": "",
+      "semana": "2026-11-16",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "tipo": "disciplina",
+      "id": "mwjnw3yxfk3lcl",
+      "dia": "4"
+    },
+    {
+      "id": "mwjnw3yxxen89p",
+      "tipo": "disciplina",
+      "semana": "2026-11-16",
+      "dia": "4",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "local": "",
+      "slot": "2"
+    },
+    {
+      "slot": "1",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "semana": "2026-12-07",
+      "local": "",
+      "tipo": "disciplina",
+      "dia": "3",
+      "id": "mwjnw3yxozre9x"
+    },
+    {
+      "slot": "2",
+      "semana": "2026-12-07",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "id": "mwjnw3yx85r2a6",
+      "local": "",
+      "tipo": "disciplina",
+      "dia": "3"
+    },
+    {
+      "local": "",
+      "tipo": "disciplina",
+      "dia": "3",
+      "slot": "3",
+      "semana": "2026-12-07",
+      "disciplinaId": "mu5mswvv2plqws",
+      "id": "mwjnw3yxonrbah"
+    },
+    {
+      "local": "",
+      "semana": "2026-12-07",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvv2plqws",
+      "id": "mwjnw3yx3n9kys",
+      "slot": "4",
+      "dia": "3"
+    },
+    {
+      "id": "mwjnw3yx2e2bhz",
+      "tipo": "disciplina",
+      "dia": "4",
+      "local": "",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "slot": "1",
+      "semana": "2026-12-07"
+    },
+    {
+      "disciplinaId": "mu5mswvvhmosp8",
+      "local": "",
+      "tipo": "disciplina",
+      "semana": "2026-12-07",
+      "dia": "4",
+      "slot": "2",
+      "id": "mwjnw3yxdk1one"
+    },
+    {
+      "dia": "1",
+      "slot": "1",
+      "local": "",
+      "id": "mwnnzyu73zy6db",
+      "disciplinaId": "mu5mswvvrnamhx",
+      "semana": "2026-11-23",
+      "tipo": "disciplina"
+    },
+    {
+      "slot": "2",
+      "semana": "2026-11-23",
+      "disciplinaId": "mu5mswvvrnamhx",
+      "local": "",
+      "dia": "1",
+      "tipo": "disciplina",
+      "id": "mwnnzyu7zxw93v"
+    },
+    {
+      "local": "",
+      "slot": "3",
+      "semana": "2026-11-23",
+      "id": "mwnnzyu748s5y2",
+      "dia": "1",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "tipo": "disciplina"
+    },
+    {
+      "dia": "1",
+      "tipo": "disciplina",
+      "id": "mwnnzyu75pr6b7",
+      "semana": "2026-11-23",
+      "local": "",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "slot": "4"
+    },
+    {
+      "id": "mwnnzyu76rpopz",
+      "disciplinaId": "mu5mswvvodd5me",
+      "tipo": "disciplina",
+      "local": "",
+      "dia": "2",
+      "semana": "2026-11-23",
+      "slot": "1"
+    },
+    {
+      "disciplinaId": "mu5mswvvodd5me",
+      "local": "",
+      "tipo": "disciplina",
+      "id": "mwnnzyu7rhgrip",
+      "semana": "2026-11-23",
+      "slot": "2",
+      "dia": "2"
+    },
+    {
+      "semana": "2026-11-23",
+      "slot": "3",
+      "dia": "2",
+      "id": "mwnnzyu7nklhqt",
+      "local": "",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvv2plqws"
+    },
+    {
+      "local": "",
+      "disciplinaId": "mu5mswvv2plqws",
+      "slot": "4",
+      "semana": "2026-11-23",
+      "id": "mwnnzyu7mwg5x1",
+      "tipo": "disciplina",
+      "dia": "2"
+    },
+    {
+      "semana": "2026-11-23",
+      "local": "",
+      "slot": "1",
+      "id": "mwnnzyu7ku2qwo",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "dia": "3"
+    },
+    {
+      "local": "",
+      "semana": "2026-11-23",
+      "tipo": "disciplina",
+      "id": "mwnnzyu7x9glf6",
+      "dia": "3",
+      "disciplinaId": "mu5mswvvhmosp8",
+      "slot": "2"
+    },
+    {
+      "semana": "2026-11-23",
+      "slot": "3",
+      "local": "",
+      "disciplinaId": "mu5mswvvodd5me",
+      "id": "mwnnzyu7uf1rb9",
+      "dia": "3",
+      "tipo": "disciplina"
+    },
+    {
+      "local": "",
+      "id": "mwnnzyu75hzwhr",
+      "disciplinaId": "mu5mswvvodd5me",
+      "slot": "4",
+      "semana": "2026-11-23",
+      "dia": "3",
+      "tipo": "disciplina"
+    },
+    {
+      "local": "",
+      "tipo": "disciplina",
+      "semana": "2026-11-23",
+      "dia": "4",
+      "slot": "1",
+      "disciplinaId": "mu5mswvv2plqws",
+      "id": "mwnnzyu7jxl50d"
+    },
+    {
+      "semana": "2026-11-23",
+      "local": "",
+      "slot": "2",
+      "disciplinaId": "mu5mswvv2plqws",
+      "id": "mwnnzyu7rzkic4",
+      "dia": "4",
+      "tipo": "disciplina"
+    },
+    {
+      "dia": "4",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "slot": "3",
+      "id": "mwnnzyu7orud9p",
+      "local": "",
+      "semana": "2026-11-23",
+      "tipo": "disciplina"
+    },
+    {
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "local": "",
+      "id": "mwnnzyu7mktz3i",
+      "slot": "4",
+      "dia": "4",
+      "semana": "2026-11-23"
+    },
+    {
+      "semana": "2026-11-23",
+      "slot": "1",
+      "disciplinaId": "mu5mswvvb6psya",
+      "id": "mwnnzyu7m77ly3",
+      "dia": "5",
+      "local": "",
+      "tipo": "disciplina"
+    },
+    {
+      "slot": "2",
+      "dia": "5",
+      "semana": "2026-11-23",
+      "disciplinaId": "mu5mswvvb6psya",
+      "id": "mwnnzyu77agii8",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "id": "mx5f0akscr89az",
+      "semana": "2026-11-30",
+      "slot": "1",
+      "dia": "1",
+      "local": "",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvrnamhx"
+    },
+    {
+      "disciplinaId": "mu5mswvvrnamhx",
+      "semana": "2026-11-30",
+      "slot": "2",
+      "id": "mx5f0akse9u71m",
+      "local": "",
+      "dia": "1",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-11-30",
+      "id": "mx5f0aksq55f1y",
+      "slot": "3",
+      "dia": "1",
+      "disciplinaId": "mu5mswvvb6psya",
+      "local": "",
+      "tipo": "disciplina"
+    },
+    {
+      "tipo": "extra",
+      "dia": "1",
+      "slot": "4",
+      "local": "",
+      "id": "mx5f0aks2gp697",
+      "titulo": "Palestra sobre o Batalhão Especializado em Policiamento de Eventos - SubCmt/BEPE - Maj PM Rocha",
+      "semana": "2026-11-30"
+    },
+    {
+      "dia": "2",
+      "slot": "1",
+      "id": "mx5f0akshu4rue",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "tipo": "disciplina",
+      "semana": "2026-11-30",
+      "local": ""
+    },
+    {
+      "semana": "2026-11-30",
+      "slot": "2",
+      "dia": "2",
+      "local": "",
+      "id": "mx5f0aksfgw3pr",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-11-30",
+      "slot": "3",
+      "dia": "2",
+      "local": "",
+      "id": "mx5f0aks1q9owe",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvv2plqws"
+    },
+    {
+      "slot": "4",
+      "local": "",
+      "dia": "2",
+      "semana": "2026-11-30",
+      "disciplinaId": "mu5mswvvodd5me",
+      "tipo": "disciplina",
+      "id": "mx5f0aksab6e02"
+    },
+    {
+      "semana": "2026-11-30",
+      "slot": "1",
+      "dia": "3",
+      "id": "mx5f0aksec80iu",
+      "local": "",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvv2plqws"
+    },
+    {
+      "tipo": "disciplina",
+      "local": "",
+      "dia": "3",
+      "disciplinaId": "mu5mswvv2plqws",
+      "id": "mx5f0aksw4t754",
+      "semana": "2026-11-30",
+      "slot": "2"
+    },
+    {
+      "local": "",
+      "semana": "2026-11-30",
+      "disciplinaId": "mu5mswvvodd5me",
+      "tipo": "disciplina",
+      "slot": "3",
+      "dia": "3",
+      "id": "mx5f0aksseqo9c"
+    },
+    {
+      "slot": "4",
+      "dia": "3",
+      "id": "mx5f0aksvx0uoj",
+      "tipo": "disciplina",
+      "semana": "2026-11-30",
+      "disciplinaId": "mu5mswvvodd5me",
+      "local": ""
+    },
+    {
+      "id": "mx5f0aksoe0hgg",
+      "disciplinaId": "mu5mswvvfnwkft",
+      "tipo": "disciplina",
+      "local": "",
+      "dia": "4",
+      "slot": "1",
+      "semana": "2026-11-30"
+    },
+    {
+      "disciplinaId": "mu5mswvvqdrn98",
+      "dia": "4",
+      "slot": "2",
+      "id": "mx5f0akse9dz6w",
+      "semana": "2026-11-30",
+      "tipo": "disciplina",
+      "local": ""
+    },
+    {
+      "local": "",
+      "disciplinaId": "mu5mswvv2plqws",
+      "semana": "2026-11-30",
+      "tipo": "disciplina",
+      "id": "mx5f0akssjfkx2",
+      "slot": "3",
+      "dia": "4"
+    },
+    {
+      "slot": "4",
+      "semana": "2026-11-30",
+      "dia": "4",
+      "local": "",
+      "tipo": "disciplina",
+      "id": "mx5f0aks7at5zl",
+      "disciplinaId": "mu5mswvv2plqws"
+    },
+    {
+      "local": "",
+      "id": "mx5f0aksv0cru4",
+      "semana": "2026-11-30",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "dia": "5",
+      "slot": "1"
+    },
+    {
+      "semana": "2026-11-30",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "dia": "5",
+      "slot": "2",
+      "id": "mx5f0aksb7huag",
+      "local": "",
+      "tipo": "disciplina"
+    },
+    {
+      "slot": "1",
+      "dia": "5",
+      "semana": "2026-12-07",
+      "id": "mxhxexm6ikew0n",
+      "tipo": "disciplina",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "local": ""
+    },
+    {
+      "tipo": "disciplina",
+      "semana": "2026-12-07",
+      "disciplinaId": "mu5mswvvd2pznb",
+      "local": "",
+      "slot": "2",
+      "id": "mxhxf1oez4ijzv",
+      "dia": "5"
+    },
+    {
+      "semana": "2026-12-07",
+      "local": "",
+      "id": "mxhxfkxi63zy23",
+      "slot": "3",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "dia": "4",
+      "tipo": "disciplina"
+    },
+    {
+      "semana": "2026-12-07",
+      "slot": "4",
+      "dia": "4",
+      "disciplinaId": "mu5mswvv3cr0ce",
+      "local": "",
+      "tipo": "disciplina",
+      "id": "mxhxfnq8f1vfrs"
+    }
+  ],
+  "disciplinas": [
+    {
+      "cor": "#c9a13d",
+      "id": "mu5mswvvtxldg8",
+      "professor": "Frederico Martins de Paula Neto",
+      "nome": "Estatística"
+    },
+    {
+      "professor": "Raphael Alexandrino Damásio",
+      "cor": "#8fa9c9",
+      "id": "mu5mswvvkome6m",
+      "nome": "Comunicação Organizacional"
+    },
+    {
+      "id": "mu5mswvv9a1y6z",
+      "nome": "Gerenciamento Integrado de Crises",
+      "professor": "Tomás Hilário Cardoso Ferreira",
+      "cor": "#a97fbf"
+    },
+    {
+      "id": "mu5mswvvfnwkft",
+      "professor": "Filipe Cardoso Borges",
+      "nome": "Gestão de Operações Policiais",
+      "cor": "#5a8f6b"
+    },
+    {
+      "id": "mu5mswvvodd5me",
+      "cor": "#c0503f",
+      "nome": "Gestão de Pessoas",
+      "professor": "Marcelo Ribeiro Vilas Boas"
+    },
+    {
+      "cor": "#c98c3d",
+      "nome": "Gestão de Projetos",
+      "professor": "Luiz Eduardo Mateus Machado",
+      "id": "mu5mswvvb6psya"
+    },
+    {
+      "nome": "Gestão do Conhecimento",
+      "professor": "Filipe Castro Gaigher",
+      "id": "mu5mswvvd2pznb",
+      "cor": "#6fb0a8"
+    },
+    {
+      "cor": "#b0779a",
+      "professor": "Paulo Henrique João Silva",
+      "nome": "Gestão Logística",
+      "id": "mu5mswvvcks7le"
+    },
+    {
+      "id": "mu5mswvvvrirs4",
+      "nome": "Gestão Orçamentária e Financeira",
+      "professor": "Thiago Matias Brey Gil",
+      "cor": "#7d8ec9"
+    },
+    {
+      "cor": "#a3a3a3",
+      "id": "mu5mswvvbkg8px",
+      "nome": "Gestão por Processos",
+      "professor": "João Paulo Fiúza da Silva"
+    },
+    {
+      "cor": "#d98a58",
+      "id": "mu5mswvvzwpejc",
+      "professor": "Tiago Farias Braga",
+      "nome": "Gestão Pública Contemporânea"
+    },
+    {
+      "professor": "Danny Zahreddine",
+      "nome": "Introdução à Geopolítica aplicada",
+      "id": "mu5mswvvrnamhx",
+      "cor": "#6f9954"
+    },
+    {
+      "nome": "Metodologia de Pesquisa I",
+      "professor": "Francis Albert Cotta Formiga",
+      "id": "mu5mswvvip7j82",
+      "cor": "#9e5b8f"
+    },
+    {
+      "id": "mu5mswvvhmosp8",
+      "professor": "Silvio José de Sousa Filho",
+      "cor": "#5f7fa6",
+      "nome": "Metodologia de Pesquisa II"
+    },
+    {
+      "nome": "Planejamento Estratégico e Trabalho de Comando",
+      "id": "mu5mswvv3cr0ce",
+      "professor": "Ricardo Belini Muffato de Souza",
+      "cor": "#c2a878"
+    },
+    {
+      "nome": "Políticas Públicas e Segurança Pública",
+      "professor": "Adriano Sérgio Lopes da Gama Cerqueira",
+      "cor": "#4f9a94",
+      "id": "mu5mswvve2w0ss"
+    },
+    {
+      "nome": "Saúde Integral na gestão de equipes e qualidade de vida na tropa",
+      "professor": "Patrícia Calado Pena",
+      "id": "mu5mswvv2plqws",
+      "cor": "#a45c5c"
+    },
+    {
+      "nome": "Tecnologia da Informação",
+      "professor": "",
+      "cor": "#8a8fbf",
+      "id": "mu5mswvv875cqm"
+    },
+    {
+      "cor": "#c9a13d",
+      "id": "mu5mswvvie4t02",
+      "professor": "",
+      "nome": "Seminário de Boas Práticas em Ciências Policiais"
+    },
+    {
+      "id": "mu5mswvvqdrn98",
+      "professor": "",
+      "nome": "Tópicos Contemporâneos: Inteligência, Segurança e Defesa",
+      "cor": "#8fa9c9"
+    },
+    {
+      "id": "mu5mswvvfrzi34",
+      "professor": "",
+      "cor": "#a97fbf",
+      "nome": "Sociologia do Crime e da Violência"
+    }
+  ],
+  "config": {
+    "driveGeral": "https://drive.google.com/drive/folders/1QyV8h_ewckUJNvNAPOC2uuXc_xJ7lX8w?usp=sharing"
+  }
+}
